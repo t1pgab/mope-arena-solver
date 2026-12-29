@@ -1,0 +1,807 @@
+{
+  "generatedAt": "2026-12-28T01:23:01.940Z",
+  "sourceFights": 4,
+  "totalHardWindows": 80,
+  "windows": [
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 10118,
+      "distAtBite": 19.9,
+      "arenaR": 186.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 20315,
+      "distAtBite": 19.8,
+      "arenaR": 186.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 41315,
+      "distAtBite": 17.2,
+      "arenaR": 186.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 46518,
+      "distAtBite": 19.4,
+      "arenaR": 186.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 52632,
+      "distAtBite": 9,
+      "arenaR": 186.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 56133,
+      "distAtBite": 23.4,
+      "arenaR": 186.5,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 66841,
+      "distAtBite": 10.1,
+      "arenaR": 180.9,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 77536,
+      "distAtBite": 25.1,
+      "arenaR": 161.1,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 89733,
+      "distAtBite": 24.8,
+      "arenaR": 161.1,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 93641,
+      "distAtBite": 11.2,
+      "arenaR": 161.1,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 105639,
+      "distAtBite": 22.6,
+      "arenaR": 161.1,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 113734,
+      "distAtBite": 28.3,
+      "arenaR": 161.1,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 132040,
+      "distAtBite": 30.2,
+      "arenaR": 140.1,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 147039,
+      "distAtBite": 20.3,
+      "arenaR": 135.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 150936,
+      "distAtBite": 15.8,
+      "arenaR": 135.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 155535,
+      "distAtBite": 22,
+      "arenaR": 135.7,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 161033,
+      "distAtBite": 31.2,
+      "arenaR": 135.7,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "2548",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 165731,
+      "distAtBite": 15.3,
+      "arenaR": 135.7,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 91925,
+      "distAtBite": 23.9,
+      "arenaR": 161.1,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 111023,
+      "distAtBite": 16.3,
+      "arenaR": 161.1,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 147521,
+      "distAtBite": 5.8,
+      "arenaR": 135.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 164117,
+      "distAtBite": 8.1,
+      "arenaR": 135.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 171118,
+      "distAtBite": 28.4,
+      "arenaR": 135.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 192216,
+      "distAtBite": 22.7,
+      "arenaR": 131.5,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 217917,
+      "distAtBite": 30.2,
+      "arenaR": 110.3,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 225918,
+      "distAtBite": 11.2,
+      "arenaR": 110.3,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 233216,
+      "distAtBite": 5.4,
+      "arenaR": 110.3,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 244116,
+      "distAtBite": 33.4,
+      "arenaR": 110.3,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 271514,
+      "distAtBite": 7.7,
+      "arenaR": 84.8,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 274514,
+      "distAtBite": 23.7,
+      "arenaR": 84.8,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 277932,
+      "distAtBite": 44.9,
+      "arenaR": 84.8,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 280932,
+      "distAtBite": 25.3,
+      "arenaR": 84.8,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3490",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 283934,
+      "distAtBite": 18.2,
+      "arenaR": 84.8,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 17405,
+      "distAtBite": 30.3,
+      "arenaR": 186.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 24101,
+      "distAtBite": 31.1,
+      "arenaR": 186.5,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 27499,
+      "distAtBite": 16.7,
+      "arenaR": 186.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 40101,
+      "distAtBite": 29.1,
+      "arenaR": 186.5,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 45898,
+      "distAtBite": 9.3,
+      "arenaR": 186.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 80619,
+      "distAtBite": 18.3,
+      "arenaR": 161.1,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 88513,
+      "distAtBite": 30.8,
+      "arenaR": 161.1,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 117743,
+      "distAtBite": 23.3,
+      "arenaR": 161.1,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 132528,
+      "distAtBite": 30.5,
+      "arenaR": 155.8,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 136330,
+      "distAtBite": 31.8,
+      "arenaR": 144.5,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 143930,
+      "distAtBite": 19.2,
+      "arenaR": 135.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 146929,
+      "distAtBite": 19.7,
+      "arenaR": 135.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 155130,
+      "distAtBite": 8.6,
+      "arenaR": 135.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 163463,
+      "distAtBite": 13.1,
+      "arenaR": 135.7,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 167261,
+      "distAtBite": 18.4,
+      "arenaR": 135.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 173368,
+      "distAtBite": 31.5,
+      "arenaR": 135.7,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 176963,
+      "distAtBite": 14.2,
+      "arenaR": 135.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 180461,
+      "distAtBite": 21.5,
+      "arenaR": 135.7,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 245516,
+      "distAtBite": 3.9,
+      "arenaR": 110.3,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 272327,
+      "distAtBite": 15.9,
+      "arenaR": 84.8,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 276827,
+      "distAtBite": 41.4,
+      "arenaR": 84.8,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 282529,
+      "distAtBite": 33.4,
+      "arenaR": 84.8,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 293732,
+      "distAtBite": 17,
+      "arenaR": 84.8,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 309028,
+      "distAtBite": 18.6,
+      "arenaR": 84.8,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 315731,
+      "distAtBite": 27.4,
+      "arenaR": 84.8,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 319926,
+      "distAtBite": 29.7,
+      "arenaR": 84.8,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "3491",
+      "speciesP1": "dragon",
+      "speciesP2": "dragon",
+      "biteAt": 345126,
+      "distAtBite": 31.2,
+      "arenaR": 84.8,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 22203,
+      "distAtBite": 6.5,
+      "arenaR": 236.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 31703,
+      "distAtBite": 17.9,
+      "arenaR": 236.5,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 36302,
+      "distAtBite": 26.3,
+      "arenaR": 236.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 45302,
+      "distAtBite": 11.1,
+      "arenaR": 236.5,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 51305,
+      "distAtBite": 27.2,
+      "arenaR": 236.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 56000,
+      "distAtBite": 27.7,
+      "arenaR": 236.5,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 61699,
+      "distAtBite": 34.4,
+      "arenaR": 236.5,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 68401,
+      "distAtBite": 17.2,
+      "arenaR": 236.5,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 87103,
+      "distAtBite": 22.6,
+      "arenaR": 217.1,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 94503,
+      "distAtBite": 23.3,
+      "arenaR": 217.1,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 99498,
+      "distAtBite": 23.7,
+      "arenaR": 217.1,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 105499,
+      "distAtBite": 20.8,
+      "arenaR": 217.1,
+      "frames": 16,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 111199,
+      "distAtBite": 27.9,
+      "arenaR": 217.1,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 126697,
+      "distAtBite": 13.5,
+      "arenaR": 217.1,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 135100,
+      "distAtBite": 19.9,
+      "arenaR": 207.2,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 147597,
+      "distAtBite": 25.1,
+      "arenaR": 197.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 151198,
+      "distAtBite": 2.3,
+      "arenaR": 197.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 185118,
+      "distAtBite": 23.7,
+      "arenaR": 197.7,
+      "frames": 14,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 188613,
+      "distAtBite": 12.8,
+      "arenaR": 197.7,
+      "frames": 15,
+      "botSummary": []
+    },
+    {
+      "arenaId": "4806",
+      "speciesP1": "dragon",
+      "speciesP2": "black_dragon",
+      "biteAt": 195913,
+      "distAtBite": 36.9,
+      "arenaR": 185.9,
+      "frames": 15,
+      "botSummary": []
+    }
+  ]
+}

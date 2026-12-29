@@ -1,0 +1,83 @@
+{
+  "manifest_version": 3,
+  "name": "Mope HUD",
+  "version": "8.4.0",
+  "minimum_chrome_version": "111",
+  "permissions": [
+    "storage",
+    "debugger",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "*://mope.io/*",
+    "*://*.mope.io/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "solver-worker.js",
+        "core/arena-physics.js",
+        "core/predictor.js",
+        "core/arena-solver.js"
+      ],
+      "matches": [
+        "*://mope.io/*",
+        "*://*.mope.io/*"
+      ]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://mope.io/*",
+        "*://*.mope.io/*"
+      ],
+      "js": [
+        "gamedata.js",
+        "telemetry.js",
+        "client.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "*://mope.io/*",
+        "*://*.mope.io/*"
+      ],
+      "js": [
+        "gamedata.js",
+        "maps.js",
+        "core/farm-grid.js",
+        "core/spatial-guard.js",
+        "core/target-brain.js",
+        "config.js",
+        "core/arena-physics.js",
+        "core/predictor.js",
+        "core/arena-solver.js",
+        "core/world-combat.js",
+        "automation.js",
+        "adapter.js",
+        "hud.js"
+      ],
+      "run_at": "document_end"
+    }
+  ]
+}

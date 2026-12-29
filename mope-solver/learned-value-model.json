@@ -1,0 +1,26 @@
+{
+  "trainedAt": "2026-12-28T01:23:01.947Z",
+  "samples": 2782,
+  "horizonMs": 2500,
+  "valAcc": 0.526,
+  "features": [
+    "bias",
+    "dist",
+    "angleAdv",
+    "centerAdv",
+    "myWall",
+    "foeWall",
+    "waterAdv",
+    "smallRing"
+  ],
+  "weights": [
+    0.00068,
+    -0.01121,
+    0.12357,
+    0.19016,
+    0.53622,
+    -0.53324,
+    0.45635,
+    0.00012
+  ]
+}
